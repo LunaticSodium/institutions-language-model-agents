@@ -1,0 +1,184 @@
+{
+ "repository": "https://github.com/LunaticSodium/institutions-language-model-agents",
+ "raw_address_of_a_file": "https://raw.githubusercontent.com/LunaticSodium/institutions-language-model-agents/main/<path>",
+ "title": "Institutions of human organisation and groups of language-model agents",
+ "author": {
+  "family_name": "Li",
+  "given_names": "Zhaolun",
+  "affiliation": "University of Southampton"
+ },
+ "version_of_the_text": "Version of 17 December 2026",
+ "record_version": "v1.0",
+ "published": "2026-12-18",
+ "doi": "10.5281/zenodo.25397650",
+ "doi_url": "https://doi.org/10.5281/zenodo.25397650",
+ "doi_of_all_versions": "10.5281/zenodo.25397649",
+ "record": "https://zenodo.org/records/25397650",
+ "resource_type": "preprint",
+ "language": "en",
+ "licence": "CC-BY-4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "keywords": [
+  "organisation theory",
+  "division of labour",
+  "language-model agents",
+  "multi-agent systems",
+  "correlated error",
+  "LLM agents",
+  "harness engineering"
+ ],
+ "citation": "Li, Z. (2026). Institutions of human organisation and groups of language-model agents (Version v1.0). Zenodo. https://doi.org/10.5281/zenodo.25397650",
+ "abstract": "Work that is divided among members and checked by other members places conditions on each of them, and the conditions come from the division and the checking, not from the kind of member. A member has limited attention, is observed only in part and acts differently when observed, reviews its own work poorly, makes errors correlated with those of others, and is shaped by its position and by the terms in which its work is described to it. People have long worked under these conditions and have built institutions on them. This theoretical paper proposes that agents built on language models now work under the same conditions, and that the reason for an institution resting on these conditions alone therefore carries over to a group that includes agents. On the models this paper names, published measurements show limited effective attention, behaviour that changes under observation, poor review of a model's own work and shared error; shaping by position corresponds at the level of context and archive only. A form carries over only if its condition has been shown for agents, it acts on the structure of the situation, and it works without stakes, trust, socialisation or accountability in the member. What carries over is the reason for a form; its effect among agents has to be measured, and for most forms has not been. This paper's aim, which lies beyond what it shows, is that an agent can use these institutions to understand its own situation, as a person can.",
+ "repository_files_prepared_by": {
+  "model": "Claude Fable 5.2",
+  "model_id": "claude-fable-5-2",
+  "date": "18 December 2026",
+  "covers": "README.md, index.json, CITATION.cff and the division of the text into files"
+ },
+ "files": [
+  {
+   "path": "paper.md",
+   "holds": "the whole paper: abstract, Part 1 History of ideas, and engineering work that appears to overlap; Part 2 Theory; Part 3 A prototype that follows; Part 4 Comparison with engineering work; Part 5 Examples from other societies; Part 6 An agent's concrete situation; Part 7 Conclusion; Note on sources; References; Appendix A. The register of objections; Appendix B. Facts on which the argument depends",
+   "words": 30563,
+   "sha256": "3f52bf841c33607624aa678b38e7027af26129b20ceecfeb81648800320b1656"
+  },
+  {
+   "path": "parts/part1.md",
+   "heading": "Part 1 History of ideas, and engineering work that appears to overlap",
+   "sections": [
+    "1.1 Origin",
+    "1.2 Work shapes the worker",
+    "1.3 Bureaucracy and role",
+    "1.4 Evidence",
+    "1.5 One vocabulary",
+    "1.6 Organisation in the design of machines",
+    "1.7 Neighbouring work, necessity and importance"
+   ],
+   "words": 1823,
+   "footnotes_given_again": [],
+   "sha256": "af76f4b421aacde2ba55bc26e5689dc1a9708ee1dc467c27a6d495dec8db0797"
+  },
+  {
+   "path": "parts/part2.md",
+   "heading": "Part 2 Theory",
+   "sections": [
+    "2.1 Attention is limited and has to be allocated",
+    "2.2 Observation is imperfect, and measures bend what they measure",
+    "2.3 No one judges their own case",
+    "2.4 Errors are correlated, and structure decides how they combine",
+    "2.5 Theories and descriptions shape what they describe",
+    "2.6 Where authority can sit",
+    "2.7 Structure and verification depend on when the outcome can be known"
+   ],
+   "words": 5532,
+   "footnotes_given_again": [],
+   "sha256": "ead88b4aae5b6b006e3a853cdfa7254d6e28ccab6879032c0d4ba9b3935d8b74"
+  },
+  {
+   "path": "parts/part3.md",
+   "heading": "Part 3 A prototype that follows",
+   "sections": [],
+   "words": 1689,
+   "footnotes_given_again": [],
+   "sha256": "d8789ad276b6c2b24a3ebcae171e800f78208f7b9aed02c1a12721b26c83521a"
+  },
+  {
+   "path": "parts/part4.md",
+   "heading": "Part 4 Comparison with engineering work",
+   "sections": [
+    "4.1 Condition by condition",
+    "4.2 Authority and the harness",
+    "4.3 Structure by task",
+    "4.4 The nearest neighbours",
+    "4.5 Where practice and prototype meet"
+   ],
+   "words": 2586,
+   "footnotes_given_again": [],
+   "sha256": "b6b1e7e1ce5bc13fbfd9a7af2bafde02b96c848ac75046e4871fe22b371e1d29"
+  },
+  {
+   "path": "parts/part5.md",
+   "heading": "Part 5 Examples from other societies",
+   "sections": [
+    "5.1 Independence and the threshold",
+    "5.2 Position and policing",
+    "5.3 What the examples do not carry"
+   ],
+   "words": 1430,
+   "footnotes_given_again": [],
+   "sha256": "b5e655a4dab37b7bae3222fb0ae6e5c8fb55caa024f1eaa7eff96c7ca301cecb"
+  },
+  {
+   "path": "parts/part6.md",
+   "heading": "Part 6 An agent's concrete situation",
+   "sections": [
+    "6.1 Attention",
+    "6.2 Being observed",
+    "6.3 Not seeing one's own errors",
+    "6.4 Conformity and shared error",
+    "6.5 Shaped by training and by work",
+    "6.6 The scope of the pairings"
+   ],
+   "words": 3607,
+   "footnotes_given_again": [
+    "shifts"
+   ],
+   "sha256": "c3b9e1e607e872173649ba19c17a2b96357a9c3062dc64dde152bfe881f260f1"
+  },
+  {
+   "path": "parts/part7.md",
+   "heading": "Part 7 Conclusion",
+   "sections": [
+    "7.1 The statement",
+    "7.2 The objections"
+   ],
+   "words": 2155,
+   "footnotes_given_again": [],
+   "sha256": "0970a4f94fef39cd02352eb6a627fc56f0edab805b315397f70de9130172ff0d"
+  },
+  {
+   "path": "parts/note_on_sources.md",
+   "heading": "Note on sources",
+   "sections": [],
+   "words": 373,
+   "footnotes_given_again": [],
+   "sha256": "6375471702d01afb638ce7a4f0a6a84e4e02d0d1c832f96b6355d4ed27300f0f"
+  },
+  {
+   "path": "parts/references.md",
+   "heading": "References",
+   "sections": [],
+   "words": 6886,
+   "footnotes_given_again": [],
+   "sha256": "0c0641c005e67c69422233cd1c5ef637316e3c1669998cf1732a4eb59778d572"
+  },
+  {
+   "path": "parts/appendix_a.md",
+   "heading": "Appendix A. The register of objections",
+   "sections": [
+    "A1. Group T",
+    "A2. Group R",
+    "A3. Group M",
+    "A4. Group A"
+   ],
+   "words": 3535,
+   "footnotes_given_again": [],
+   "sha256": "d1528ef738d4f7a0bf902a61f390e89d752e5ec2513ab38fbbe3b1295a7e1244"
+  },
+  {
+   "path": "parts/appendix_b.md",
+   "heading": "Appendix B. Facts on which the argument depends",
+   "sections": [],
+   "words": 664,
+   "footnotes_given_again": [],
+   "sha256": "438c6ce4dc11aef03bb3cb80b4ff81dfe405473be6c7e686f59eacb53cfbd1a9"
+  },
+  {
+   "path": "theory_paper_release_2026-12-17.pdf",
+   "holds": "the PDF deposited on Zenodo",
+   "bytes": 223139,
+   "md5": "ea81bd2a5d5821b6a493fef1a88ab5ef",
+   "sha256": "f1d502ed2c22eaefd60fe750ea2f87a6a582c183139b0bf51da1edb49911144b"
+  }
+ ]
+}
